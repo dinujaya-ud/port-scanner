@@ -10,3 +10,6 @@ def scan_port(ipaddress, port):
         sock.close()
     except:
         print("[-] Port Closed " + str(port))
+
+targets = input("[*] Enter Target To Scan: ")
+ports = input("[*] Enter Ports to Scan: ")
