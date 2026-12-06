@@ -1,6 +1,9 @@
 import socket
 import termcolor
 
+def scan(target, ports):
+    for port in range(1, ports):
+        scan_port(target, port)
 
 def scan_port(ipaddress, port):
     try:
@@ -12,4 +15,7 @@ def scan_port(ipaddress, port):
         print("[-] Port Closed " + str(port))
 
 targets = input("[*] Enter Target To Scan: ")
-ports = input("[*] Enter Ports to Scan: ")
+ports = input("[*] Enter How Many Ports You Want To Scan: ")
+
+
+
