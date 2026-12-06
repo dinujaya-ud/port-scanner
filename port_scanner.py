@@ -16,6 +16,10 @@ def scan_port(ipaddress, port):
 
 targets = input("[*] Enter Target To Scan: ")
 ports = input("[*] Enter How Many Ports You Want To Scan: ")
+if ',' in targets:
+    print("[*] Scanning Multiple Targets")
+    for ip_addr in targets.split(','):
+    scan(ip_addr.strip(' '), ports)
 
 
 
