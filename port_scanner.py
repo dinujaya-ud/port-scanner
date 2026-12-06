@@ -6,6 +6,7 @@ def scan_port(ipaddress, port):
     try:
         sock = socket.socket()
         sock.connect((ipaddress, port))
-        print("Port Opened")
+        print("[+] Port Opened " + str(port))
+        sock.close()
     except:
-        print("Port Closed")
+        print("[-] Port Closed " + str(port))
